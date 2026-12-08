@@ -26,7 +26,7 @@ void coin_sharing(std::string name, int& thief_coins, int& companion_coins) {
             continue;
         }
 
-        if (coins == 1) {
+        if (coins == 1 && thief_coins == companion_coins) {
             coins--;
             Dead_coins++;
         } else {
